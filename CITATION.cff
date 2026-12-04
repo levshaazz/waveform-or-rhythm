@@ -25,12 +25,19 @@ keywords:
   - benchmark
 preferred-citation:
   type: article
-  title: "Waveform or rhythm? A BPE tokenisation benchmark for EEG"
+  title: "Waveform or Rhythm? A BPE Tokenisation Benchmark for EEG"
   authors:
     - family-names: Nasybullin
-      given-names: Albert A.
+      given-names: A. A.
     - family-names: Kornaev
-      given-names: Alexey V.
-  journal: "Proceedings of the Southwest State University. Computer Science, Computer Engineering and Control"
+      given-names: A. V.
+  journal: "Proceedings of the Southwest State University"
   year: 2026
-  url: "https://github.com/levshaazz/waveform-or-rhythm"
+  volume: 30
+  issue: 3
+  start: 189
+  end: 209
+  doi: "10.21869/2223-1560-2026-30-3-189-209"
+  url: "https://izvestswsu.elpub.ru/jour/article/view/1767"
+  languages:
+    - rus
